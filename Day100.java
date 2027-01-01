@@ -9,7 +9,7 @@ public class Solution extends VersionControl {
         while (left < right) {
             int mid = left + (right - left) / 2;
             if (isBadVersion(mid)) {
-                right = mid; // mid could be the first bad version.
+                right = mid; // mid could be the first bad version
             } else {
                 left = mid + 1; // everything up to mid is good.
             }
