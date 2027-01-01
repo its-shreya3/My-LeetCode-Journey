@@ -11,7 +11,7 @@ public class Solution extends VersionControl {
             if (isBadVersion(mid)) {
                 right = mid; // mid could be the first bad version
             } else {
-                left = mid + 1; // everything up to mid is good
+                left = mid + 1; // everything up to mid is good.
             }
         }
 
